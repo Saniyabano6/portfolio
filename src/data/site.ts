@@ -4,7 +4,14 @@ export const LINKEDIN = "https://www.linkedin.com/in/saniya-bano-bba467316/";
 export const GITHUB = "https://github.com/Saniyabano6";
 
 export type Project = {
-  name: string; cat: string; stack: string; pts: string[]; gh: string; wip?: boolean;
+  name: string;
+  cat: string;
+  stack: string;
+  pts: string[];
+  gh: string;
+  number?: string;
+  eyebrow?: string;
+  wip?: boolean;
 };
 
 export const PROJECTS: Project[] = [
