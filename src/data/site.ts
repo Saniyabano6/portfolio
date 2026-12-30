@@ -58,8 +58,20 @@ export const SKILLS: Record<string, string[]> = {
 };
 
 export const JOURNEY = [
-  { t: "Diploma in Computer Science and Engineering", s: "GGP Bahraich, 2022 to 2025. 81%, Rank 1" },
-  { t: "Software Development Intern, 45-day industrial training", s: "Full-stack web development: database connectivity, CRUD operations, UI optimization" },
-  { t: "B.Tech Electronics Engineering", s: "Harcourt Butler Technical University, Kanpur, 2025 to 2028. All India Rank 33 in CUET-UG 2025" },
-  { t: "Web Development Head", s: "Association of Electronics Engineering, HBTU Kanpur. Led the team on technical projects and events" },
+  {
+    t: "Diploma in Computer Science and Engineering",
+    s: "GGP Bahraich, 2022 to 2025. 81%, Rank 1"
+  },
+  {
+    t: "Software Development Intern, 45-day industrial training",
+    s: "Full-stack web development: database connectivity, CRUD operations, UI optimization"
+  },
+  {
+    t: "B.Tech Electronics Engineering",
+    s: "Harcourt Butler Technical University, Kanpur, 2025 to 2028. All India Rank 33 in CUET-UG 2025"
+  },
+  {
+    t: "Web Development Head",
+    s: "Association of Electronics Engineering, HBTU Kanpur. Led the team on technical projects and events"
+  }
 ];
